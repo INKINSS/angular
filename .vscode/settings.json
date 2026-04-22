@@ -1,0 +1,10 @@
+{
+    "conventionalCommits.scopes": [
+        "components",
+        "interface",
+        "installs",
+        "config",
+        "app",
+        "pages"
+    ]
+}
