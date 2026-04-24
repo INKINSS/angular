@@ -1,0 +1,6 @@
+<div>
+    @if (product()) {
+        <p>has seleccionado: <strong>{{product().name}}</strong></p>
+        <button class="bg-blue-500 rounded-lg px-4 py-2" (click)="addToCard()">añadir al carrito</button>
+    }
+</div>
