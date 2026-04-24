@@ -3,6 +3,13 @@
 {
   "extends": "./tsconfig.json",
   "compilerOptions": {
+    "paths": {
+      "@/app/*": ["./src/app/*"]
+    },
+    "target": "es2022",
+    "experimentalDecorators": true,
+    "emitDecoratorMetadata": false,
+    "useDefineForClassFields": true,
     "types": [
       "node"
     ]
