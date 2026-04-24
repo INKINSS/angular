@@ -1,7 +1,23 @@
-@for (product of products; track product.id) {
-    <ul>
-        <li>{{product.name}}</li>
-    </ul>
-} @empty {
-    <p>no hay productos para mostrar</p>
+<ul class="flex flex-col items-center justify-center gap-4">
+@for (product of products; track $index) {
+    <li (click)="selectedProduct = product">
+        @switch (product.name) {
+            @case ("Notebook") {
+                <p>es una notebook</p>
+            }
+            @case("Mobile") {
+                <p>es un móvil</p>
+            }
+            @case ("Ipad") {
+                <p>es una tablet</p>
+            }
+            @default {
+                <p>{{product.name}}</p>
+            }
+        }
+    </li>
 }
+@if (selectedProduct) {
+    <ProductDetail [product]="selectedProduct" (added)="onAdded()"  />
+}
+</ul>
